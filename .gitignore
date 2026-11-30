@@ -1,0 +1,13 @@
+# Local EDA caches and build output
+*.kicad_prl
+fp-info-cache
+*-backups/
+*.lck
+**/build/
+**/__pycache__/
+.venv/
+.env
+# Historical coursework and third-party materials: local only
+/references/
+/docs/datasheets/
+/docs/design/
